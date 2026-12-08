@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Auto-DCA"
+repository-code: "https://github.com/temex12/automatedDCA"
+authors:
+  - family-names: Abraha
+    given-names: Temesgen Mikael
+preferred-citation:
+  type: article
+  title: "Auto-DCA: An automated approach to decline curve analysis"
+  authors:
+    - family-names: Abraha
+      given-names: Temesgen Mikael
+    - family-names: Anjum
+      given-names: Afra Antara
+    - family-names: Najjaran
+      given-names: Homayoun
+    - family-names: Lasserre
+      given-names: Patricia
+    - family-names: Lucet
+      given-names: Yves
+  journal: "Applied Computing and Geosciences"
+  volume: 32
+  start: 100419
+  year: 2026
+  doi: "10.1016/j.acags.2026.100419"
