@@ -269,3 +269,23 @@ The analysis supports both database connections and CSV files, with identical fu
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+
+## Citation
+
+If you use Auto-DCA in your work, please cite our paper:
+
+Abraha, T. M., Anjum, A. A., Najjaran, H., Lasserre, P., & Lucet, Y. (2026). Auto-DCA: An automated approach to decline curve analysis. *Applied Computing and Geosciences*, 32, 100419. https://doi.org/10.1016/j.acags.2026.100419
+
+```bibtex
+@article{abraha2026autodca,
+  title   = {Auto-DCA: An automated approach to decline curve analysis},
+  author  = {Abraha, Temesgen Mikael and Anjum, Afra Antara and Najjaran, Homayoun and Lasserre, Patricia and Lucet, Yves},
+  journal = {Applied Computing and Geosciences},
+  volume  = {32},
+  pages   = {100419},
+  year    = {2026},
+  issn    = {2590-1974},
+  doi     = {10.1016/j.acags.2026.100419},
+  url     = {https://www.sciencedirect.com/science/article/pii/S2590197426001035}
+}
+```
